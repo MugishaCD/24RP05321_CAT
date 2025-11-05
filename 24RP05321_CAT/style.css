@@ -1,0 +1,80 @@
+:root {
+    --primary-color: #0e2235;
+    --secondary-color: #0f2a3d;
+    --accent-color: #462623;
+    --light-color: #13596a;
+    --dark-color: #051c32;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #989420;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--light-color) !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: rgb(12, 62, 67);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #182811;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(52, 152, 219, 0.1);
+}
+
+.footer {
+    background-color: var(--dark-color);
+    color: rgb(145, 83, 83);
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(63, 89, 30, 0.25);
+}
+
+.search-box {
+    max-width: 400px;
+}
+
+.availability-badge {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+}
